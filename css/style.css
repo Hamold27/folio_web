@@ -40,10 +40,22 @@ ul { list-style: none; }
 /* =========================================================
  *  2. 首頁
  * ========================================================= */
-.page-home { background: var(--black); }
+.page-home { background: #00081f; }   /* WebGL 不支援時的深海藍底色 */
+
+/* 海流粒子背景（js/ocean-bg.js） */
+.ocean-bg {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: 0;
+  pointer-events: none;
+}
 
 .home {
   position: relative;
+  z-index: 1;
   min-height: 100vh;
   min-height: 100svh;
   overflow: hidden;

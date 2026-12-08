@@ -16,10 +16,13 @@
 </head>
 <body class="page-home">
 
+  <!-- ============ 背景：粒子控制_海流（TouchDesigner 移植，js/ocean-bg.js） ============ -->
+  <canvas class="ocean-bg" id="oceanBg" aria-hidden="true"></canvas>
+
   <main class="home">
     <!-- ============ 中央 Portfolio Logo（眼睛會跟著滑鼠） ============ -->
     <div class="home-logo" id="homeLogo" aria-label="Portfolio">
-      <img class="home-logo__base" src="images/logo/logo-home.jpg" alt="Portfolio">
+      <img class="home-logo__base" src="images/logo/logo-home.png" alt="Portfolio">
       <!-- 兩個眼睛：位置以 % 對齊 logo 圖片，換 logo 圖時要一起調整 css 裡的 .eye--1 / .eye--2 -->
       <span class="eye eye--1"><img class="eye__pupil" src="images/logo/pupil1.png" alt=""></span>
       <span class="eye eye--2"><img class="eye__pupil" src="images/logo/pupil2.png" alt=""></span>
@@ -55,5 +58,6 @@
   </main>
 
   <script src="js/main.js"></script>
+  <script src="js/ocean-bg.js"></script>
 </body>
 </html>
