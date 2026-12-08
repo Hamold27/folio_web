@@ -93,6 +93,8 @@ ul { list-style: none; }
 .hand-link--tr { right: 1.4vw; top: 2.8vw;  width: 10vw; }     /* Packaging & Binding */
 .hand-link--bl { left: 2.4vw;  bottom: 2.2vw; width: 11.2vw; } /* Web Design */
 .hand-link--br { right: 1.4vw; bottom: 2vw;  width: 11.3vw; }  /* Fine Arts */
+.hand-link--ml { left: 2.6vw;  top: 50%; width: 9vw;  translate: 0 -50%; }  /* Poster */
+.hand-link--mr { right: 1.4vw; top: 50%; width: 11vw; translate: 0 -50%; }  /* Interaction Design */
 .hand-link--center {                                           /* About ME */
   left: 50%;
   top: calc(50% + min(15vw, 31svh));
@@ -106,6 +108,8 @@ ul { list-style: none; }
   .hand-link { animation: fade-up .8s ease both; }
   .hand-link--tl { animation-delay: .25s; }
   .hand-link--tr { animation-delay: .35s; }
+  .hand-link--ml { animation-delay: .4s; }
+  .hand-link--mr { animation-delay: .5s; }
   .hand-link--center { animation-delay: .45s; }
   .hand-link--bl { animation-delay: .55s; }
   .hand-link--br { animation-delay: .65s; }
@@ -395,7 +399,79 @@ ul { list-style: none; }
 .lightbox--single .lightbox__next { display: none; }
 
 /* =========================================================
- *  10. 響應式
+ *  10. 還沒放圖片時的佔位框（Poster / Interaction 共用）
+ *  <figure class="slot"> 裡的圖片載入失敗 → 顯示虛線框和檔名
+ * ========================================================= */
+.slot { position: relative; margin: 0; background: #f4f4f4; overflow: hidden; }
+.slot > img, .slot > video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.slot.is-missing > img, .slot.is-missing > video, .slot.is-missing > iframe { display: none; }
+.slot.is-missing > .placeholder {
+  display: grid;
+  place-content: center;
+  text-align: center;
+  position: absolute;
+  inset: 0;
+  border: 2px dashed #cfcfcf;
+  color: var(--muted);
+  font-size: 15px;
+  padding: 12px;
+}
+
+/* =========================================================
+ *  11. Poster
+ * ========================================================= */
+.posters {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  gap: clamp(28px, 3vw, 56px) clamp(16px, 2vw, 40px);
+}
+.poster-card .slot { aspect-ratio: 2 / 3; }                  /* A 系列直式海報；橫式改成 3 / 2 */
+.poster-card .slot img { transition: transform .6s ease; }
+.poster-card:hover .slot img { transform: scale(1.03); }
+.poster-card__info { margin-top: 14px; display: grid; gap: 4px; }
+.poster-card__title { font-weight: 500; font-size: clamp(16px, 1.15vw, 21px); }
+.poster-card__meta { font-size: 14px; color: var(--muted); }
+.poster-card__desc { font-size: 15px; color: var(--ink-soft); margin-top: 4px; }
+
+/* =========================================================
+ *  12. Interaction Design
+ * ========================================================= */
+.ix { margin-bottom: clamp(72px, 9vw, 180px); }
+.ix__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px; margin-bottom: clamp(16px, 2vw, 36px); }
+.ix__head .project-title { margin: 0; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.tags li { font-size: 13px; font-weight: 400; padding: 3px 12px; border: 1.5px solid var(--ink); border-radius: 999px; }
+.ix__body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: clamp(20px, 3vw, 60px);
+  align-items: start;
+}
+.ix__media { aspect-ratio: 16 / 9; border-radius: 6px; }
+.ix__media iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.ix__text { display: grid; gap: 1em; font-size: clamp(14px, 1.05vw, 18px); line-height: 1.8; }
+.ix__spec { display: grid; grid-template-columns: 5em 1fr; gap: .2em 1em; color: var(--ink-soft); }
+.ix__spec dt { font-weight: 500; color: var(--ink); }
+.ix__link {
+  justify-self: start;
+  font-weight: 400;
+  padding: 8px 20px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  transition: transform .2s, background .2s;
+}
+.ix__link:hover { transform: translateY(-2px); background: var(--accent); }
+.ix__gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(10px, 1.2vw, 21px);
+  margin-top: clamp(16px, 2vw, 36px);
+}
+.ix__gallery .slot { aspect-ratio: 4 / 3; }
+
+/* =========================================================
+ *  13. 響應式
  * ========================================================= */
 @media (max-width: 900px) {
   /* 首頁：手機直式時 logo 放大、手寫字放大 */
@@ -405,6 +481,8 @@ ul { list-style: none; }
   .hand-link--bl { left: 5vw; bottom: 7vw; width: 28vw; }
   .hand-link--br { right: 5vw; bottom: 7vw; width: 26vw; }
   .hand-link--center { top: calc(50% + 24vw); width: 26vw; }
+  .hand-link--ml { left: 5vw;  top: auto; bottom: 24vw; width: 22vw; translate: 0 0; }
+  .hand-link--mr { right: 5vw; top: auto; bottom: 22vw; width: 25vw; translate: 0 0; }
 
   .about { grid-template-columns: 1fr; row-gap: 48px; font-size: 17px; }
   .about__heading--me { margin-top: 1.6em; }
@@ -424,4 +502,7 @@ ul { list-style: none; }
   .book__text { order: 2; padding-right: 0; }
   .spec { margin-bottom: 1em; }
   .book__pair { width: 100%; }
+
+  .ix__body { grid-template-columns: 1fr; }
+  .ix__gallery { grid-template-columns: 1fr 1fr; }
 }

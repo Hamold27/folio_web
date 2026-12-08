@@ -1,0 +1,1 @@
+海報圖片放這裡：poster-01.jpg、poster-02.jpg …（檔名要和 poster.html 裡的一致）

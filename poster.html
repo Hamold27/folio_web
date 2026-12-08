@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poster｜Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+<link rel="icon" href="images/logo/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="images/logo/favicon.png">
+<link rel="apple-touch-icon" href="images/logo/apple-touch-icon.png">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-sub">
+
+  <header class="site-header">
+    <a class="site-logo" href="index.html" aria-label="回首頁"><img src="images/logo/logo-header.jpg" alt="Portfolio"></a>
+  </header>
+
+  <main class="section">
+    <div class="page-title">
+      <img src="images/hand/poster.png" alt="Poster">
+      <p class="page-title__caption">海報設計</p>
+    </div>
+
+    <!-- =========================================================
+         新增一張海報：
+           1. 圖片存成 images/poster/poster-05.jpg（檔名自己取也可以）
+           2. 複製下面任一個 <article class="poster-card"> … </article>，改 src、標題、說明
+         刪除：整個 <article> 刪掉即可。排列順序 = 這裡的順序。
+         橫式海報：在 <figure class="slot"> 加上 style="aspect-ratio: 3 / 2"
+         ========================================================= -->
+    <div class="posters">
+      <article class="poster-card">
+        <figure class="slot">
+          <img class="zoomable" src="images/poster/poster-01.jpg" alt="海報作品 1" loading="lazy" onerror="this.parentNode.classList.add('is-missing')">
+          <figcaption class="placeholder">海報 1<br><small>images/poster/poster-01.jpg</small></figcaption>
+        </figure>
+        <div class="poster-card__info">
+          <h2 class="poster-card__title">海報作品 1</h2>
+          <p class="poster-card__meta">年份・課程 / 尺寸</p>
+          <p class="poster-card__desc">一兩句作品說明。</p>
+        </div>
+      </article>
+      <article class="poster-card">
+        <figure class="slot">
+          <img class="zoomable" src="images/poster/poster-02.jpg" alt="海報作品 2" loading="lazy" onerror="this.parentNode.classList.add('is-missing')">
+          <figcaption class="placeholder">海報 2<br><small>images/poster/poster-02.jpg</small></figcaption>
+        </figure>
+        <div class="poster-card__info">
+          <h2 class="poster-card__title">海報作品 2</h2>
+          <p class="poster-card__meta">年份・課程 / 尺寸</p>
+          <p class="poster-card__desc">一兩句作品說明。</p>
+        </div>
+      </article>
+      <article class="poster-card">
+        <figure class="slot">
+          <img class="zoomable" src="images/poster/poster-03.jpg" alt="海報作品 3" loading="lazy" onerror="this.parentNode.classList.add('is-missing')">
+          <figcaption class="placeholder">海報 3<br><small>images/poster/poster-03.jpg</small></figcaption>
+        </figure>
+        <div class="poster-card__info">
+          <h2 class="poster-card__title">海報作品 3</h2>
+          <p class="poster-card__meta">年份・課程 / 尺寸</p>
+          <p class="poster-card__desc">一兩句作品說明。</p>
+        </div>
+      </article>
+      <article class="poster-card">
+        <figure class="slot">
+          <img class="zoomable" src="images/poster/poster-04.jpg" alt="海報作品 4" loading="lazy" onerror="this.parentNode.classList.add('is-missing')">
+          <figcaption class="placeholder">海報 4<br><small>images/poster/poster-04.jpg</small></figcaption>
+        </figure>
+        <div class="poster-card__info">
+          <h2 class="poster-card__title">海報作品 4</h2>
+          <p class="poster-card__meta">年份・課程 / 尺寸</p>
+          <p class="poster-card__desc">一兩句作品說明。</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <nav class="pager" aria-label="頁面切換">
+    <a class="pager__link" href="typography.html"><span class="pager__hint">← 上一頁</span><img src="images/hand/typography.png" alt="Typography &amp; Layout"></a>
+    <a class="pager__link pager__link--next" href="web.html"><span class="pager__hint">下一頁 →</span><img src="images/hand/web-design.png" alt="Web Design"></a>
+  </nav>
+
+  <script src="js/lightbox.js"></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interaction Design｜Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+<link rel="icon" href="images/logo/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="images/logo/favicon.png">
+<link rel="apple-touch-icon" href="images/logo/apple-touch-icon.png">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-sub">
+
+  <header class="site-header">
+    <a class="site-logo" href="index.html" aria-label="回首頁"><img src="images/logo/logo-header.jpg" alt="Portfolio"></a>
+  </header>
+
+  <main class="section">
+    <div class="page-title">
+      <img src="images/hand/interaction.png" alt="Interaction Design">
+      <p class="page-title__caption">互動設計・實體運算</p>
+    </div>
+
+    <!-- 新增一個互動作品：複製一整個 <article class="ix"> … </article>，
+         把裡面的 slug（例如 candle）、標題、標籤、說明換掉，圖片 / 影片放進 images/interaction/ -->
+
+    <!-- ================= 點蠟燭開關 ================= -->
+    <article class="ix">
+      <header class="ix__head">
+        <h2 class="project-title">點蠟燭開關</h2>
+        <ul class="tags"><li>Arduino</li><li>火焰感測</li><li>實體互動</li></ul>
+      </header>
+      <div class="ix__body">
+        <!-- 影片：把 mp4 存成 images/interaction/candle.mp4
+             用 YouTube 的話，把整個 <video> 換成：
+             <iframe src="https://www.youtube.com/embed/影片ID" allowfullscreen></iframe> -->
+        <figure class="slot ix__media">
+          <video src="images/interaction/candle.mp4" controls playsinline muted loop preload="metadata" onerror="this.parentNode.classList.add('is-missing')"></video>
+          <figcaption class="placeholder">操作影片<br><small>images/interaction/candle.mp4</small></figcaption>
+        </figure>
+        <div class="ix__text">
+          <p>用真的蠟燭當作開關：點亮燭台上的蠟燭，火焰感測器偵測到火光，燈就跟著亮起。</p><p>【請換成你的作品說明：想解決什麼、使用者怎麼操作、做了什麼嘗試。】</p>
+          <dl class="ix__spec"><dt>互動方式</dt><dd>點燃蠟燭</dd><dt>使用技術</dt><dd>Arduino、火焰感測器</dd><dt>年份</dt><dd>2026</dd></dl>
+          <!-- 有線上展示或 Behance 頁面的話，把 # 換成網址；沒有就刪掉這行 -->
+          <a class="ix__link" href="#" target="_blank" rel="noopener">看完整專案 ↗</a>
+        </div>
+      </div>
+      <div class="ix__gallery">
+        <figure class="slot">
+          <img class="zoomable" src="images/interaction/candle-1.jpg" alt="點蠟燭開關 成品照" loading="lazy" onerror="this.parentNode.classList.add('is-missing')">
+          <figcaption class="placeholder">成品照<br><small>images/interaction/candle-1.jpg</small></figcaption>
+        </figure>
+        <figure class="slot">
+          <img class="zoomable" src="images/interaction/candle-2.jpg" alt="點蠟燭開關 過程 / 草圖" loading="lazy" onerror="this.parentNode.classList.add('is-missing')">
+          <figcaption class="placeholder">過程 / 草圖<br><small>images/interaction/candle-2.jpg</small></figcaption>
+        </figure>
+        <figure class="slot">
+          <img class="zoomable" src="images/interaction/candle-3.jpg" alt="點蠟燭開關 接線 / 結構" loading="lazy" onerror="this.parentNode.classList.add('is-missing')">
+          <figcaption class="placeholder">接線 / 結構<br><small>images/interaction/candle-3.jpg</small></figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <!-- ================= RAND() 骰子檯燈 ================= -->
+    <article class="ix">
+      <header class="ix__head">
+        <h2 class="project-title">RAND() 骰子檯燈</h2>
+        <ul class="tags"><li>Arduino</li><li>實體互動</li></ul>
+      </header>
+      <div class="ix__body">
+        <!-- 影片：把 mp4 存成 images/interaction/rand-dice.mp4
+             用 YouTube 的話，把整個 <video> 換成：
+             <iframe src="https://www.youtube.com/embed/影片ID" allowfullscreen></iframe> -->
+        <figure class="slot ix__media">
+          <video src="images/interaction/rand-dice.mp4" controls playsinline muted loop preload="metadata" onerror="this.parentNode.classList.add('is-missing')"></video>
+          <figcaption class="placeholder">操作影片<br><small>images/interaction/rand-dice.mp4</small></figcaption>
+        </figure>
+        <div class="ix__text">
+          <p>【請換成你的作品說明：想解決什麼、使用者怎麼操作、做了什麼嘗試。】</p>
+          <dl class="ix__spec"><dt>互動方式</dt><dd>（例：擲骰子）</dd><dt>使用技術</dt><dd>Arduino</dd><dt>年份</dt><dd>2026</dd></dl>
+          <!-- 有線上展示或 Behance 頁面的話，把 # 換成網址；沒有就刪掉這行 -->
+          <a class="ix__link" href="#" target="_blank" rel="noopener">看完整專案 ↗</a>
+        </div>
+      </div>
+      <div class="ix__gallery">
+        <figure class="slot">
+          <img class="zoomable" src="images/interaction/rand-dice-1.jpg" alt="RAND() 骰子檯燈 成品照" loading="lazy" onerror="this.parentNode.classList.add('is-missing')">
+          <figcaption class="placeholder">成品照<br><small>images/interaction/rand-dice-1.jpg</small></figcaption>
+        </figure>
+        <figure class="slot">
+          <img class="zoomable" src="images/interaction/rand-dice-2.jpg" alt="RAND() 骰子檯燈 過程 / 草圖" loading="lazy" onerror="this.parentNode.classList.add('is-missing')">
+          <figcaption class="placeholder">過程 / 草圖<br><small>images/interaction/rand-dice-2.jpg</small></figcaption>
+        </figure>
+        <figure class="slot">
+          <img class="zoomable" src="images/interaction/rand-dice-3.jpg" alt="RAND() 骰子檯燈 接線 / 結構" loading="lazy" onerror="this.parentNode.classList.add('is-missing')">
+          <figcaption class="placeholder">接線 / 結構<br><small>images/interaction/rand-dice-3.jpg</small></figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <!-- ================= BARLAST 鑰匙檯燈 ================= -->
+    <article class="ix">
+      <header class="ix__head">
+        <h2 class="project-title">BARLAST 鑰匙檯燈</h2>
+        <ul class="tags"><li>產品改裝</li><li>3D 列印</li></ul>
+      </header>
+      <div class="ix__body">
+        <!-- 影片：把 mp4 存成 images/interaction/barlast.mp4
+             用 YouTube 的話，把整個 <video> 換成：
+             <iframe src="https://www.youtube.com/embed/影片ID" allowfullscreen></iframe> -->
+        <figure class="slot ix__media">
+          <video src="images/interaction/barlast.mp4" controls playsinline muted loop preload="metadata" onerror="this.parentNode.classList.add('is-missing')"></video>
+          <figcaption class="placeholder">操作影片<br><small>images/interaction/barlast.mp4</small></figcaption>
+        </figure>
+        <div class="ix__text">
+          <p>把 IKEA BARLAST 桌燈改裝成只能用鑰匙開關的檯燈。</p><p>【請換成你的作品說明：想解決什麼、使用者怎麼操作、做了什麼嘗試。】</p>
+          <dl class="ix__spec"><dt>互動方式</dt><dd>插入鑰匙轉動</dd><dt>使用技術</dt><dd>鑰匙開關、3D 列印零件</dd><dt>年份</dt><dd>2026</dd></dl>
+          <!-- 有線上展示或 Behance 頁面的話，把 # 換成網址；沒有就刪掉這行 -->
+          <a class="ix__link" href="#" target="_blank" rel="noopener">看完整專案 ↗</a>
+        </div>
+      </div>
+      <div class="ix__gallery">
+        <figure class="slot">
+          <img class="zoomable" src="images/interaction/barlast-1.jpg" alt="BARLAST 鑰匙檯燈 成品照" loading="lazy" onerror="this.parentNode.classList.add('is-missing')">
+          <figcaption class="placeholder">成品照<br><small>images/interaction/barlast-1.jpg</small></figcaption>
+        </figure>
+        <figure class="slot">
+          <img class="zoomable" src="images/interaction/barlast-2.jpg" alt="BARLAST 鑰匙檯燈 過程 / 草圖" loading="lazy" onerror="this.parentNode.classList.add('is-missing')">
+          <figcaption class="placeholder">過程 / 草圖<br><small>images/interaction/barlast-2.jpg</small></figcaption>
+        </figure>
+        <figure class="slot">
+          <img class="zoomable" src="images/interaction/barlast-3.jpg" alt="BARLAST 鑰匙檯燈 接線 / 結構" loading="lazy" onerror="this.parentNode.classList.add('is-missing')">
+          <figcaption class="placeholder">接線 / 結構<br><small>images/interaction/barlast-3.jpg</small></figcaption>
+        </figure>
+      </div>
+    </article>
+
+  </main>
+
+  <nav class="pager" aria-label="頁面切換">
+    <a class="pager__link" href="web.html"><span class="pager__hint">← 上一頁</span><img src="images/hand/web-design.png" alt="Web Design"></a>
+    <a class="pager__link pager__link--next" href="packaging.html"><span class="pager__hint">下一頁 →</span><img src="images/hand/packaging.png" alt="Packaging &amp; Binding"></a>
+  </nav>
+
+  <script src="js/lightbox.js"></script>
+</body>
+</html>

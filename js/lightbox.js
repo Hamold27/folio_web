@@ -90,11 +90,17 @@ const Lightbox = (function () {
   // 一般頁面的 .zoomable 圖片：同一頁的圖可以左右切換
   const zoomables = Array.from(document.querySelectorAll('img.zoomable'));
   if (zoomables.length) {
-    const list = zoomables.map((el) => ({ src: el.currentSrc || el.src, caption: el.alt }));
-    zoomables.forEach((el, i) => {
+    // 點的當下才建清單，還沒放圖片（載入失敗）的佔位框會自動跳過
+    const show = (el) => {
+      const ready = zoomables.filter((z) => z.complete && z.naturalWidth > 0);
+      const i = ready.indexOf(el);
+      if (i < 0) return;
+      open(ready.map((z) => ({ src: z.currentSrc || z.src, caption: z.alt })), i);
+    };
+    zoomables.forEach((el) => {
       el.tabIndex = 0;
-      el.addEventListener('click', () => open(list, i));
-      el.addEventListener('keydown', (e) => { if (e.key === 'Enter') open(list, i); });
+      el.addEventListener('click', () => show(el));
+      el.addEventListener('keydown', (e) => { if (e.key === 'Enter') show(el); });
     });
   }
 

@@ -1,0 +1,3 @@
+互動作品放這裡：
+影片 candle.mp4 / rand-dice.mp4 / barlast.mp4
+照片 candle-1.jpg、candle-2.jpg、candle-3.jpg …（檔名要和 interaction.html 裡的一致）
