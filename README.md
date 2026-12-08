@@ -3,6 +3,8 @@
 用 VS Code 打開這個資料夾，安裝 **Live Server** 擴充套件後，在 `index.html` 上按右鍵 →「Open with Live Server」就能預覽。
 （直接雙擊 `index.html` 也能看，大部分功能都正常。）
 
+修改檔案後會自動 commit 並推送到 GitHub。
+
 ## 檔案結構
 
 ```
