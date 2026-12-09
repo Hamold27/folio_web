@@ -73,8 +73,8 @@ images/
 `title` 會顯示在放大檢視下方，目前都是空的，可以補上作品名稱。
 
 **還沒放的圖片**（頁面上會顯示虛線框）：
-- `images/typography/coffee.png` — 野人咖啡 文字造型
-- `images/typography/dream.png` — 夢遊 文字造型期末
+- `images/poster/poster-01.jpg` ~ `poster-04.jpg` — 海報作品
+- `images/interaction/` — 三個互動作品的影片（.mp4）和照片（-1/-2/-3.jpg）
 
 **QR code 連結**：`about.html` 裡兩個 `href="#"` 換成你的 Behance / LinkedIn 網址。
 
