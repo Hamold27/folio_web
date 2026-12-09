@@ -496,7 +496,8 @@ ul { list-style: none; }
   .hand-link--br { right: 5vw; bottom: 7vw; width: 26vw; }
   .hand-link--ml { left: 5vw;  top: 57vh; top: 57svh; width: 22vw; translate: 0 0; }
   .hand-link--mr { right: 5vw; top: 56vh; top: 56svh; width: 25vw; translate: 0 0; }
-  .hand-link--center { top: 73vh; top: 73svh; width: 26vw; }
+  /* Poster / Interaction 暫時隱藏時 About ME 放 62%；恢復兩個連結後改回 73vh / 73svh */
+  .hand-link--center { top: 62vh; top: 62svh; width: 26vw; }
 
   .about { grid-template-columns: 1fr; row-gap: 48px; font-size: 17px; }
   .about__heading--me { margin-top: 1.6em; }
