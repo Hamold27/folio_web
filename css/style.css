@@ -245,6 +245,7 @@ ul { list-style: none; }
 .typo--wangyang  { grid-column: 1 / span 5; aspect-ratio: 1; }
 .typo-text       { grid-column: 7 / span 6; align-self: center; font-size: clamp(15px, 1.15vw, 22px); color: var(--ink-soft); }
 .typo-text h2    { font-weight: 300; font-size: 1.25em; margin-bottom: .8em; color: var(--ink); }
+.typo-text p + p { margin-top: .8em; }
 .typo--confusion { grid-column: 1 / span 3; aspect-ratio: 1; }
 .typo--exhausted { grid-column: 4 / span 3; aspect-ratio: 1; }
 .typo--coffee    { grid-column: 7 / span 6; aspect-ratio: 16 / 9; align-self: end; }
