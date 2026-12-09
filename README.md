@@ -72,6 +72,11 @@ images/
 ```
 `title` 會顯示在放大檢視下方，目前都是空的，可以補上作品名稱。
 
+**Poster / Interaction Design 目前暫時隱藏**（頁面檔案還在，只是首頁和上下頁不會連過去）。放好作品後要恢復：
+1. `index.html` 選單裡把 Poster、Interaction 兩個連結的 `<!-- -->` 註解拿掉
+2. `typography.html`、`web.html`、`packaging.html` 底部的上下頁連結照旁邊註解改回來
+3. `css/style.css` 響應式區的 `.hand-link--center` 改回 `top: 73vh; top: 73svh;`
+
 **還沒放的圖片**（頁面上會顯示虛線框）：
 - `images/poster/poster-01.jpg` ~ `poster-04.jpg` — 海報作品
 - `images/interaction/` — 三個互動作品的影片（.mp4）和照片（-1/-2/-3.jpg）
