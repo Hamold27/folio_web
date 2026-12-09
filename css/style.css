@@ -489,7 +489,7 @@ ul { list-style: none; }
 @media (max-width: 900px) {
   /* 首頁：手機直式時 logo 放大、手寫字放大 */
   /* 直式手機：logo 往上移，Poster / Interaction / About 平均分布在 logo 下方，避免中間空一大塊 */
-  .home-logo { width: 88vw; margin-top: -7vh; margin-top: -7svh; }
+  .home-logo { width: 88vw; margin-top: -4vh; margin-top: -4svh; }
   .hand-link--tl { left: 5vw; top: 6vw; width: 26vw; }
   .hand-link--tr { right: 5vw; top: 6vw; width: 25vw; }
   .hand-link--bl { left: 5vw; bottom: 7vw; width: 28vw; }
