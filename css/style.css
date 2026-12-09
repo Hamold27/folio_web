@@ -494,9 +494,9 @@ ul { list-style: none; }
   .hand-link--tr { right: 5vw; top: 6vw; width: 25vw; }
   .hand-link--bl { left: 5vw; bottom: 7vw; width: 28vw; }
   .hand-link--br { right: 5vw; bottom: 7vw; width: 26vw; }
-  .hand-link--ml { left: 5vw;  top: 58vh; top: 58svh; width: 22vw; translate: 0 0; }
-  .hand-link--mr { right: 5vw; top: 57vh; top: 57svh; width: 25vw; translate: 0 0; }
-  .hand-link--center { top: 70vh; top: 70svh; width: 26vw; }
+  .hand-link--ml { left: 5vw;  top: 56vh; top: 56svh; width: 22vw; translate: 0 0; }
+  .hand-link--mr { right: 5vw; top: 55vh; top: 55svh; width: 25vw; translate: 0 0; }
+  .hand-link--center { top: 71vh; top: 71svh; width: 26vw; }
 
   .about { grid-template-columns: 1fr; row-gap: 48px; font-size: 17px; }
   .about__heading--me { margin-top: 1.6em; }
